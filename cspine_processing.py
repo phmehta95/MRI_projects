@@ -18,4 +18,5 @@ patient_id = read_dicom.PatientID
 modality = read_dicom.Modality
 study_date = read_dicom.StudyDate
 
+#print
 print(patient_id, modality, study_date)
